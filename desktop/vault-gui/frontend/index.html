@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vault</title>
+    <link rel="stylesheet" href="/src/style.css" />  <!-- adjust if your css is in src/app.css -->
+  </head>
+  <body>
+    <div class="container">
+      <h1>Vault</h1>
+      <p class="subtitle">Encrypt files & folders securely before sharing</p>
+
+      <div id="drop-zone" class="drop-zone">
+        <div class="drop-content">
+          <p>Drop a file or folder here to encrypt</p>
+          <p class="small">or</p>
+          <button id="select-btn">Select File / Folder</button>
+        </div>
+      </div>
+
+      <div id="status" class="status hidden">
+        <p id="status-text">Ready...</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
